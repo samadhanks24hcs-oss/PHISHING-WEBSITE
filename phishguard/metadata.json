@@ -1,0 +1,6 @@
+{
+  "name": "PhishGuard",
+  "description": "Phishing attack simulation, browser-based heuristic email and URL inspection, and cybersecurity awareness training platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
